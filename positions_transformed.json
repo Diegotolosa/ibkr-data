@@ -1,0 +1,38 @@
+[
+  {
+    "snapshot_date": "2026-01-29",
+    "symbol": "PPFD",
+    "quantity": 550,
+    "cost_basis_price": 91.4707125,
+    "mark_price": 91.995,
+    "position_value": 50597.25,
+    "fifo_pnl_unrealized": 288.358125
+  },
+  {
+    "snapshot_date": "2026-01-29",
+    "symbol": "QDVG",
+    "quantity": 15000,
+    "cost_basis_price": 10.373184,
+    "mark_price": 10.374,
+    "position_value": 155610,
+    "fifo_pnl_unrealized": 12.24
+  },
+  {
+    "snapshot_date": "2026-01-29",
+    "symbol": "GSL",
+    "quantity": 2800,
+    "cost_basis_price": 35.475,
+    "mark_price": 37.51,
+    "position_value": 105028,
+    "fifo_pnl_unrealized": 5698
+  },
+  {
+    "snapshot_date": "2026-01-29",
+    "symbol": "SCCO",
+    "quantity": 262,
+    "cost_basis_price": 191.935,
+    "mark_price": 198.18,
+    "position_value": 51923.16,
+    "fifo_pnl_unrealized": 1636.19
+  }
+]

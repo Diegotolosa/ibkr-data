@@ -1,0 +1,32 @@
+{
+  "name": "ibkr-data",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Diegotolosa/ibkr-data.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Diegotolosa/ibkr-data/issues"
+  },
+  "homepage": "https://github.com/Diegotolosa/ibkr-data#readme",
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.91.0",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "fast-xml-parser": "^5.3.3",
+    "node-fetch": "^3.3.2"
+  }
+}
