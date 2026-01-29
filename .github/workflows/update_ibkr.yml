@@ -1,0 +1,20 @@
+name: Actualizar IBKR
+
+on:
+  schedule:
+    - cron: "0 12 * * *"  # Se ejecuta todos los días a las 12:00 UTC
+  workflow_dispatch:  # Permite ejecutar manualmente desde GitHub
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Instalar Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: "20"
+      - name: Ejecutar transformación
+        run: |
+          npm install
+          node transformData.js
